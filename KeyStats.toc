@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: KeyStats
+## Notes: Shows only the stats that matter for your spec in the character sheet, with the change when you swap gear. /keystats
+## Version: 1.0.0
+## Author: DrVonMiau
+## X-License: MIT
+## Category: Character
+## IconTexture: Interface\Icons\INV_Misc_Book_09
+## SavedVariables: KeyStatsDB
+
+KeyStats.lua
