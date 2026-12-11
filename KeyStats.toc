@@ -4,8 +4,9 @@
 ## Version: 1.0.0
 ## Author: DrVonMiau
 ## X-License: MIT
+## X-Curse-Project-ID: 1867078
 ## Category: Character
-## IconTexture: Interface\Icons\INV_Misc_Book_09
+## IconTexture: Interface\AddOns\KeyStats\media\icon
 ## SavedVariables: KeyStatsDB
 
 KeyStats.lua
